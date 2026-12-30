@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Soft Minimal Page Background */
+body {
+    background-color: #eef2f6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding: 40px 15px;
+    color: #334155;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #1e293b;
+    letter-spacing: 1px;
+}
+
+/* 1. Prominent Outer Border Around Whole Table Box */
+table {
+    width: 85%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 3px solid #64748b; /* Prominent outer border */
+    box-shadow: 0 10px 25px rgba(100, 116, 139, 0.2);
+}
+
+/* Header Styling + Inner Dashed Line */
+thead tr {
+    background-color: #cbd5e1;
+    border-bottom: 2px dashed #475569;
+}
+
+th, td {
+    padding: 16px;
+    font-size: 16px;
+}
+
+th {
+    font-weight: 700;
+    color: #1e293b;
+}
+
+/* 2. Soft Row Background Colors + Different Colored Dashed Inner Lines */
+tbody tr:nth-child(1) {
+    background-color: #f8fafc;
+    border-bottom: 2px dashed #3b82f6; /* Dashed Soft Blue Line */
+}
+
+tbody tr:nth-child(2) {
+    background-color: #f0fdf4; /* Very Soft Mint Background */
+    border-bottom: 2px dashed #10b981; /* Dashed Soft Green Line */
+}
+
+tbody tr:nth-child(3) {
+    background-color: #fdf2f8; /* Very Soft Pink Background */
+    border-bottom: 2px dashed #ec4899; /* Dashed Soft Pink Line */
+}
+
+/* 3. Box Hover Color Change */
+tbody td {
+    transition: background-color 1s ease;
+}
+
+tbody td:hover {
+    background-color: #dbeafe;
+    cursor: pointer;
+}
+
+/* Links */
+td a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 500;
+}
+
+/* Circular Image + Pop-out Hover */
+td img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    border: 3px solid #94a3b8;
+    object-fit: cover;
+    background-color: #ffffff;
+    transition: transform 1s ease, border-color 1s ease;
+}
+
+td img:hover {
+    transform: scale(1.35);
+    border-color: #2563eb;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Soft Minimal Buttons + Hover Color Change */
+.btn-edit,
+.btn-delete {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    margin: 0 4px;
+    transition: all 1s ease;
+}
+
+/* Edit Button */
+.btn-edit {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    border-color: #93c5fd;
+}
+
+.btn-edit:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+    border-color: #1d4ed8;
+}
+
+/* Delete Button */
+.btn-delete {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    border-color: #fca5a5;
+}
+
+.btn-delete:hover {
+    background-color: #dc2626;
+    color: #ffffff;
+    border-color: #b91c1c;
+}
+
+
